@@ -1,0 +1,6 @@
+# Preliminary research dependencies, unpinned
+Pillow
+numpy
+pyarrow
+torch
+torchvision
